@@ -2,6 +2,10 @@
 
 Premium streetwear brand lokal Indonesia.
 
+## Live Demo
+
+🔗 **https://brand-clothes-liart.vercel.app/**
+
 ## Description
 
 Brand Chendra adalah brand streetwear premium lokal Indonesia yang menghadirkan koleksi pakaian original dengan desain unik, material premium, dan kualitas terbaik. Bukan sekadar baju — ini cara lo nunjukin siapa lo sebenernya.
@@ -32,7 +36,7 @@ Brand Chendra adalah brand streetwear premium lokal Indonesia yang menghadirkan 
 ## Project Structure
 
 ```
-frankenweeniee/
+brand-clothes/
 ├── index.html          # Main HTML page
 ├── css/
 │   └── style.css       # All styles
@@ -47,15 +51,15 @@ frankenweeniee/
 ## How to Run
 
 1. Clone or download this repository
-2. Navigate to the project directory:
    ```bash
-   cd frankenweeniee
+   git clone https://github.com/chendramas/brand-clothes.git
+   cd brand-clothes
    ```
-3. Start a local HTTP server:
+2. Start a local HTTP server:
    ```bash
    python3 -m http.server 8000
    ```
-4. Open your browser and go to `http://localhost:8000`
+3. Open your browser and go to `http://localhost:8000`
 
 ## Screenshots
 
