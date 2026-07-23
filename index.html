@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand Chendra</title>
+  <meta name="description" content="Brand Chendra — premium streetwear brand lokal Indonesia. Koleksi pakaian original dengan desain unik, material premium, dan kualitas terbaik. Bukan sekadar baju.">
+  <meta property="og:title" content="Brand Chendra — Wear Your Own Story">
+  <meta property="og:description" content="Premium streetwear brand lokal Indonesia. Koleksi pakaian original dengan desain unik, material premium, dan kualitas terbaik.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&q=80">
+  <meta property="og:url" content="https://brandchendra.com">
+  <meta property="og:type" content="website">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-left">
+    <a href="#" class="nav-logo" onclick="event.preventDefault();window.scrollTo({top:0,behavior:'smooth'})">Brand Chendra</a>
+    <div class="nav-links">
+      <a href="#products">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#story">Our Story</a>
+      <a href="#lookbook">Lookbook</a>
+    </div>
+  </div>
+  <div class="nav-right">
+    <button class="nav-icon" aria-label="Search" onclick="document.getElementById('search-modal').classList.add('active');document.getElementById('search-input').focus()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </button>
+    <button class="nav-icon" aria-label="Account" onclick="document.getElementById('account-modal').classList.add('active')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </button>
+    <button class="nav-icon" aria-label="Cart" onclick="document.getElementById('cart-sidebar').classList.add('active')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-label animate">Fall / Winter 2025</div>
+      <h1 class="animate animate-delay-1">Wear Your<br><em>Own Story</em></h1>
+      <p class="hero-desc animate animate-delay-2">Koleksi pakaian yang dirancang untuk mereka yang berani tampil beda. Setiap piece punya karakter, bukan cuma ikut tren.</p>
+      <div class="hero-btns animate animate-delay-3">
+        <a href="#products" class="btn-primary">Shop Now</a>
+        <a href="#lookbook" class="btn-outline">Lookbook</a>
+      </div>
+      <div class="hero-stats animate animate-delay-4">
+        <div class="hero-stat">
+          <div class="stat-val">120+</div>
+          <div class="stat-lbl">Pieces</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-val">100%</div>
+          <div class="stat-lbl">Original</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-val">2025</div>
+          <div class="stat-lbl">Est.</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image animate animate-delay-2">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80" alt="Brand Chendra collection" loading="eager">
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" role="marquee" aria-label="Brand highlights">
+  <div class="marquee-inner">
+    <span class="marquee-item">New Collection</span>
+    <span class="marquee-item">Original Design</span>
+    <span class="marquee-item">Premium Quality</span>
+    <span class="marquee-item">Limited Edition</span>
+    <span class="marquee-item">Streetwear</span>
+    <span class="marquee-item">Free Shipping</span>
+    <span class="marquee-item">New Collection</span>
+    <span class="marquee-item">Original Design</span>
+    <span class="marquee-item">Premium Quality</span>
+    <span class="marquee-item">Limited Edition</span>
+    <span class="marquee-item">Streetwear</span>
+    <span class="marquee-item">Free Shipping</span>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="section" id="products" aria-label="Featured products">
+  <div class="section-label animate">Curated Selection</div>
+  <h2 class="section-title animate animate-delay-1">Featured Pieces</h2>
+  <div class="products-grid">
+    <div class="product-card animate">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80" alt="Oversized Graphic Tee">
+        <span class="product-badge badge-new">New</span>
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Oversized Graphic Tee</div>
+      <div class="product-price">Rp 285.000</div>
+    </div>
+    <div class="product-card animate animate-delay-1">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80" alt="Washed Denim Jacket">
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Washed Denim Jacket</div>
+      <div class="product-price">Rp 650.000</div>
+    </div>
+    <div class="product-card animate animate-delay-2">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80" alt="Patchwork Cargo Pants">
+        <span class="product-badge badge-exclusive">Exclusive</span>
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Patchwork Cargo Pants</div>
+      <div class="product-price">Rp 475.000</div>
+    </div>
+    <div class="product-card animate animate-delay-3">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80" alt="Embroidered Hoodie">
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Embroidered Hoodie</div>
+      <div class="product-price">Rp 420.000</div>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:48px;" class="animate">
+    <a href="#new-arrivals" class="btn-outline">View All Products</a>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section class="section" id="new-arrivals" aria-label="New arrivals">
+  <div class="section-label animate">Just Dropped</div>
+  <h2 class="section-title animate animate-delay-1">New Arrivals</h2>
+  <div class="new-arrivals-grid">
+    <div class="product-card animate">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1434389677669-e08b4cda3a0a?w=700&q=80" alt="Distressed Oversized Jacket">
+        <span class="product-badge badge-new">New</span>
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Distressed Oversized Jacket</div>
+      <div class="product-price">Rp 725.000</div>
+    </div>
+    <div class="product-card animate animate-delay-1">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80" alt="Puffer Vest Olive">
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Puffer Vest Olive</div>
+      <div class="product-price">Rp 520.000</div>
+    </div>
+    <div class="product-card animate animate-delay-2">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80" alt="Washed Typography Tee">
+        <span class="product-badge badge-new">New</span>
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Washed Typography Tee</div>
+      <div class="product-price">Rp 265.000</div>
+    </div>
+    <div class="product-card animate animate-delay-3">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&q=80" alt="Chunky Runner Sneakers">
+        <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+      </div>
+      <div class="product-name">Chunky Runner Sneakers</div>
+      <div class="product-price">Rp 890.000</div>
+    </div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="section" id="best-sellers" aria-label="Best sellers">
+  <div class="section-label animate">Customer Favorites</div>
+  <h2 class="section-title animate animate-delay-1">Best Sellers</h2>
+  <div class="best-sellers-wrapper animate animate-delay-2">
+    <button class="scroll-arrow scroll-arrow--left" aria-label="Scroll left" onclick="document.querySelector('.best-sellers-scroll').scrollBy({left:-280,behavior:'smooth'})">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="best-sellers-scroll">
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80" alt="Essential Boxy Tee">
+          <span class="product-badge badge-bestseller">Best Seller</span>
+          <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+        </div>
+        <div class="product-name">Essential Boxy Tee</div>
+        <div class="product-price">Rp 225.000</div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80" alt="Relaxed Fit Jeans">
+          <span class="product-badge badge-bestseller">Best Seller</span>
+          <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+        </div>
+        <div class="product-name">Relaxed Fit Jeans</div>
+        <div class="product-price">Rp 485.000</div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80" alt="Heavyweight Hoodie">
+          <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+        </div>
+        <div class="product-name">Heavyweight Hoodie</div>
+        <div class="product-price">Rp 450.000</div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80" alt="Canvas Tote Bag">
+          <span class="product-badge badge-bestseller">Best Seller</span>
+          <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+        </div>
+        <div class="product-name">Canvas Tote Bag</div>
+        <div class="product-price">Rp 175.000</div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=600&q=80" alt="Logo Dad Cap">
+          <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+        </div>
+        <div class="product-name">Logo Dad Cap</div>
+        <div class="product-price">Rp 155.000</div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80" alt="Track Pants Black">
+          <span class="product-badge badge-bestseller">Best Seller</span>
+          <button class="product-quick" onclick="openQuickView(this)">Quick View</button>
+        </div>
+        <div class="product-name">Track Pants Black</div>
+        <div class="product-price">Rp 395.000</div>
+      </div>
+    </div>
+    <button class="scroll-arrow scroll-arrow--right" aria-label="Scroll right" onclick="document.querySelector('.best-sellers-scroll').scrollBy({left:280,behavior:'smooth'})">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials" aria-label="Customer testimonials">
+  <div class="section-label animate">What They Say</div>
+  <h2 class="section-title animate animate-delay-1">Customer Stories</h2>
+  <div class="testimonials-grid">
+    <div class="testimonial-card animate">
+      <div class="testimonial-quote">&ldquo;</div>
+      <div class="testimonial-stars">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="testimonial-text">Kualitasnya juara banget. Udah 6 bulan dipake rutin masih kayak baru. Cutting-nya pas di badan, ga terlalu loose ga terlalu tight. Ini brand lokal yang beneran serius soal detail.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Raka Pratama">
+        </div>
+        <div class="testimonial-info">
+          <div class="testimonial-name">Raka Pratama</div>
+          <div class="testimonial-handle">@rakaprtm</div>
+           <div class="verified-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Verified Buyer</div>
+          </div>
+      </div>
+    </div>
+    <div class="testimonial-card animate animate-delay-1">
+      <div class="testimonial-quote">&ldquo;</div>
+      <div class="testimonial-stars">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="testimonial-text">Finally, brand lokal yang ga malu-maluin. Desainnya clean, materialnya premium, dan harganya masuk akal buat kualitas segini. Jacket washed denim-nya jadi daily driver gue sekarang.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Salsa Aurellia">
+        </div>
+        <div class="testimonial-info">
+          <div class="testimonial-name">Salsa Aurellia</div>
+          <div class="testimonial-handle">@salsa.aurel</div>
+           <div class="verified-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Verified Buyer</div>
+          </div>
+      </div>
+    </div>
+    <div class="testimonial-card animate animate-delay-2">
+      <div class="testimonial-quote">&ldquo;</div>
+      <div class="testimonial-stars">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="testimonial-text">Gue udah langganan dari drop pertama. Yang paling gue suka: mereka ga pernah compromise soal kualitas. Setiap piece berasa dikerjain, bukan sekadar diproduksi massal. Respect.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Dimas Kurniawan">
+        </div>
+        <div class="testimonial-info">
+          <div class="testimonial-name">Dimas Kurniawan</div>
+          <div class="testimonial-handle">@dimas.krn</div>
+           <div class="verified-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Verified Buyer</div>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIZE GUIDE -->
+<section class="section" id="size-guide" aria-label="Size guide">
+  <div class="section-label animate">Find Your Fit</div>
+  <h2 class="section-title animate animate-delay-1">Size Guide</h2>
+  <div class="size-guide-wrapper animate animate-delay-2">
+    <div class="size-guide-tabs" role="tablist">
+      <button class="size-tab active" role="tab" aria-selected="true" onclick="switchSizeTab(this,'tops')">Tops</button>
+      <button class="size-tab" role="tab" aria-selected="false" onclick="switchSizeTab(this,'bottoms')">Bottoms</button>
+      <button class="size-tab" role="tab" aria-selected="false" onclick="switchSizeTab(this,'outerwear')">Outerwear</button>
+    </div>
+
+    <table class="size-table" id="size-tops">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Chest (cm)</th>
+          <th>Length (cm)</th>
+          <th>Shoulder (cm)</th>
+          <th>Sleeve (cm)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>S</td><td>104</td><td>68</td><td>46</td><td>22</td></tr>
+        <tr><td>M</td><td>110</td><td>71</td><td>48</td><td>23</td></tr>
+        <tr><td>L</td><td>116</td><td>74</td><td>50</td><td>24</td></tr>
+        <tr><td>XL</td><td>122</td><td>77</td><td>52</td><td>25</td></tr>
+        <tr><td>XXL</td><td>128</td><td>80</td><td>54</td><td>26</td></tr>
+      </tbody>
+    </table>
+
+    <table class="size-table" id="size-bottoms" style="display:none;">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Waist (cm)</th>
+          <th>Hip (cm)</th>
+          <th>Length (cm)</th>
+          <th>Thigh (cm)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>S</td><td>72</td><td>98</td><td>100</td><td>58</td></tr>
+        <tr><td>M</td><td>76</td><td>102</td><td>102</td><td>60</td></tr>
+        <tr><td>L</td><td>80</td><td>106</td><td>104</td><td>62</td></tr>
+        <tr><td>XL</td><td>84</td><td>110</td><td>106</td><td>64</td></tr>
+        <tr><td>XXL</td><td>88</td><td>114</td><td>108</td><td>66</td></tr>
+      </tbody>
+    </table>
+
+    <table class="size-table" id="size-outerwear" style="display:none;">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Chest (cm)</th>
+          <th>Length (cm)</th>
+          <th>Shoulder (cm)</th>
+          <th>Sleeve (cm)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>S</td><td>112</td><td>70</td><td>48</td><td>62</td></tr>
+        <tr><td>M</td><td>118</td><td>73</td><td>50</td><td>64</td></tr>
+        <tr><td>L</td><td>124</td><td>76</td><td>52</td><td>66</td></tr>
+        <tr><td>XL</td><td>130</td><td>79</td><td>54</td><td>68</td></tr>
+        <tr><td>XXL</td><td>136</td><td>82</td><td>56</td><td>70</td></tr>
+      </tbody>
+    </table>
+
+    <p class="size-guide-note">Ukuran di atas adalah panduan umum. Setiap produk bisa sedikit berbeda.<br><strong>Tip:</strong> Kalau lo di antara dua size, pilih yang lebih besar untuk fit santai.</p>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="heritage" id="story" aria-label="Our story">
+  <div class="heritage-inner">
+    <div class="heritage-image animate">
+      <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=800&q=80" alt="Our workshop">
+    </div>
+    <div class="heritage-text">
+      <div class="section-label animate">Our Heritage</div>
+      <h2 class="section-title animate animate-delay-1">Bukan Sekadar<br>Baju</h2>
+      <p class="animate animate-delay-2">Brand Chendra lahir dari keyakinan bahwa pakaian adalah cara paling jujur untuk nge-ekspresiin diri. Kami ga ngikutin fast fashion — kami bikin piece yang bisa lo pake bertahun-tahun.</p>
+      <p class="animate animate-delay-2">Setiap desain dijahit dengan material pilihan dan attention to detail yang ga main-main. Dari cutting sampai finishing, semuanya dipikirin matang.</p>
+      <div class="heritage-values animate animate-delay-3">
+        <div class="heritage-value">
+          <h4>Quality</h4>
+          <p>Material premium</p>
+        </div>
+        <div class="heritage-value">
+          <h4>Original</h4>
+          <p>100% original design</p>
+        </div>
+        <div class="heritage-value">
+          <h4>Timeless</h4>
+          <p>Bukan fast fashion</p>
+        </div>
+      </div>
+      <a href="#story" class="btn-outline animate animate-delay-4">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="section" id="collections" aria-label="Collections">
+  <div class="section-label animate">Explore</div>
+  <h2 class="section-title animate animate-delay-1">Collections</h2>
+  <div class="collections-grid">
+    <div class="collection-card animate">
+      <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=800&q=80" alt="Streetwear collection">
+      <div class="collection-overlay">
+        <h3>Streetwear</h3>
+        <span>Explore <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </div>
+    <div class="collection-card animate animate-delay-1">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80" alt="Essentials collection">
+      <div class="collection-overlay">
+        <h3>Essentials</h3>
+        <span>Explore <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </div>
+    <div class="collection-card animate animate-delay-2">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80" alt="Collab series">
+      <div class="collection-overlay">
+        <h3>Collab Series</h3>
+        <span>Explore <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOOKBOOK -->
+<section class="section" id="lookbook" aria-label="Lookbook">
+  <div class="section-label animate">Lookbook</div>
+  <h2 class="section-title animate animate-delay-1">FW25 Campaign</h2>
+  <div class="lookbook-grid">
+    <div class="lookbook-item animate">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80" alt="Lookbook 1">
+    </div>
+    <div class="lookbook-item animate animate-delay-1">
+      <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80" alt="Lookbook 2">
+    </div>
+    <div class="lookbook-item animate animate-delay-2">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80" alt="Lookbook 3">
+    </div>
+    <div class="lookbook-item animate animate-delay-3">
+      <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&q=80" alt="Lookbook 4">
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM FEED -->
+<section class="section" id="instagram" aria-label="Instagram feed">
+  <div class="section-label animate">Follow Us</div>
+  <h2 class="section-title animate animate-delay-1">@Brand Chendra</h2>
+  <div class="instagram-grid animate animate-delay-2">
+    <a href="https://instagram.com/brandchendra" target="_blank" class="instagram-item" aria-label="Instagram post 1">
+      <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=400&q=80" alt="Instagram post">
+      <div class="instagram-overlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+    </a>
+    <a href="https://instagram.com/brandchendra" target="_blank" class="instagram-item" aria-label="Instagram post 2">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80" alt="Instagram post">
+      <div class="instagram-overlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+    </a>
+    <a href="https://instagram.com/brandchendra" target="_blank" class="instagram-item" aria-label="Instagram post 3">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80" alt="Instagram post">
+      <div class="instagram-overlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+    </a>
+    <a href="https://instagram.com/brandchendra" target="_blank" class="instagram-item" aria-label="Instagram post 4">
+      <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80" alt="Instagram post">
+      <div class="instagram-overlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+    </a>
+    <a href="https://instagram.com/brandchendra" target="_blank" class="instagram-item" aria-label="Instagram post 5">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400&q=80" alt="Instagram post">
+      <div class="instagram-overlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+    </a>
+    <a href="https://instagram.com/brandchendra" target="_blank" class="instagram-item" aria-label="Instagram post 6">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&q=80" alt="Instagram post">
+      <div class="instagram-overlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+    </a>
+  </div>
+  <div class="instagram-cta animate animate-delay-3">
+    <a href="https://instagram.com/brandchendra" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+      Follow @Brand Chendra
+    </a>
+  </div>
+</section>
+
+<!-- VIP -->
+<section class="dark-section" aria-label="VIP membership">
+  <div class="dark-inner">
+    <div class="dark-text">
+      <div class="section-label animate">Exclusive Access</div>
+      <h2 class="section-title animate animate-delay-1">Join the<br><em style="font-family:'Playfair Display',serif;">Inner Circle</em></h2>
+      <p class="animate animate-delay-2">Dapetin akses eksklusif ke koleksi terbaru sebelum orang lain, undangan private event, dan diskon khusus member.</p>
+      <ul class="dark-benefits animate animate-delay-2">
+        <li>Early access ke setiap drop baru</li>
+        <li>Diskon eksklusif 15% untuk member</li>
+        <li>Undangan private sale & event</li>
+        <li>Free shipping untuk semua order</li>
+      </ul>
+      <a href="#" class="btn-gold animate animate-delay-3" onclick="event.preventDefault();alert('Coming Soon! Stay tuned for VIP membership.')">Join Now</a>
+    </div>
+    <div class="dark-image animate animate-delay-2">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80" alt="VIP membership">
+      <div class="vip-badge">VIP Member</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Brand Chendra</h3>
+        <p>Bukan sekadar baju. Ini cara lo nunjukin siapa lo sebenernya.</p>
+        <div class="newsletter">
+          <input type="email" id="newsletter-email" placeholder="Email lo">
+          <button onclick="handleSubscribe()">Subscribe</button>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#best-sellers">Best Sellers</a>
+        <a href="#collections">Collections</a>
+        <a href="#products">Sale</a>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <a href="#story">Our Story</a>
+        <a href="#size-guide">Size Guide</a>
+        <a href="#size-guide">Shipping</a>
+        <a href="#" onclick="event.preventDefault();alert('Coming Soon! Our returns policy will be available shortly.')">Returns</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#instagram">Instagram</a>
+        <a href="https://tiktok.com/@brandchendra" target="_blank">TikTok</a>
+        <a href="https://twitter.com/brandchendra" target="_blank">Twitter</a>
+        <a href="mailto:hello@brandchendra.com">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Brand Chendra. All rights reserved.</span>
+      <div class="footer-socials">
+        <a href="https://instagram.com/brandchendra" target="_blank" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://tiktok.com/@brandchendra" target="_blank" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        <a href="https://twitter.com/brandchendra" target="_blank" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M13.232 10.232L20 4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- MODALS -->
+<!-- Search Modal -->
+<div id="search-modal" class="modal-overlay" role="dialog" aria-label="Search" aria-modal="true">
+  <div class="modal-content modal-search">
+    <button class="modal-close" aria-label="Close search" onclick="this.closest('.modal-overlay').classList.remove('active')">&times;</button>
+    <h3 class="modal-title">Search</h3>
+    <div class="search-input-wrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="search-input" placeholder="Search products..." autocomplete="off">
+    </div>
+    <p class="modal-hint">Press Enter to search</p>
+  </div>
+</div>
+
+<!-- Account Modal -->
+<div id="account-modal" class="modal-overlay" role="dialog" aria-label="Account login" aria-modal="true">
+  <div class="modal-content modal-account">
+    <button class="modal-close" aria-label="Close login" onclick="this.closest('.modal-overlay').classList.remove('active')">&times;</button>
+    <h3 class="modal-title">Welcome Back</h3>
+    <p class="modal-subtitle">Sign in to your account</p>
+    <form onsubmit="event.preventDefault();alert('Coming Soon! Account features are under development.')" class="modal-form">
+      <label class="modal-label" for="login-email">Email</label>
+      <input type="email" id="login-email" class="modal-input" placeholder="your@email.com" required>
+      <label class="modal-label" for="login-password">Password</label>
+      <input type="password" id="login-password" class="modal-input" placeholder="••••••••" required>
+      <button type="submit" class="btn-primary modal-submit">Sign In</button>
+    </form>
+    <p class="modal-footer-text">Don't have an account? <a href="#" onclick="event.preventDefault();alert('Coming Soon!')">Create one</a></p>
+  </div>
+</div>
+
+<!-- Cart Sidebar -->
+<div id="cart-sidebar" class="modal-overlay cart-overlay" role="dialog" aria-label="Shopping cart" aria-modal="true">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h3 class="modal-title">Your Cart</h3>
+      <button class="modal-close" aria-label="Close cart" onclick="this.closest('.modal-overlay').classList.remove('active')">&times;</button>
+    </div>
+    <div class="cart-empty">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity=".3"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <p>Your cart is empty</p>
+      <a href="#products" class="btn-outline" onclick="this.closest('.modal-overlay').classList.remove('active')">Continue Shopping</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- Quick View Modal -->
+<div id="quick-view-modal" class="modal-overlay" role="dialog" aria-label="Quick view product" aria-modal="true">
+  <div class="modal-content modal-quick-view">
+    <button class="modal-close" aria-label="Close quick view" onclick="closeQuickView()">&times;</button>
+    <div class="qv-layout">
+      <div class="qv-image">
+        <img id="qv-img" src="" alt="">
+      </div>
+      <div class="qv-info">
+        <h3 class="modal-title" id="qv-name"></h3>
+        <div class="qv-price" id="qv-price"></div>
+        <div class="qv-divider"></div>
+        <p class="qv-desc">Premium quality piece from the Brand Chendra collection. Crafted with care and attention to detail.</p>
+        <div class="qv-sizes">
+          <span class="qv-size-label">Size</span>
+          <div class="qv-size-options">
+            <button class="qv-size-btn">S</button>
+            <button class="qv-size-btn active">M</button>
+            <button class="qv-size-btn">L</button>
+            <button class="qv-size-btn">XL</button>
+          </div>
+        </div>
+        <button class="btn-primary qv-add-btn" onclick="alert('Coming Soon! Cart functionality is under development.')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
